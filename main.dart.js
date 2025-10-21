@@ -83770,7 +83770,7 @@ r=A.c([A.rc(l,l,A.a2Q(r,s?B.Kb:B.k,l),l,l,m.gafg(),l,l,l)],q)
 p=A.cd(m.a.c.b,l,l,l,A.K(a).ok.e,l,l)
 o=A.cd("by "+m.a.c.c,l,l,l,A.K(a).ok.w,l,l)
 n=m.a.c
-q=A.c([new A.AB(r,new A.xs(new A.qK(j,k.d,1/0,350,B.iv,l),l),300,!0,l),new A.MG(new A.bp(B.fD,A.h8(A.c([p,B.eQ,o,B.cj,A.j7(A.c([B.FB,A.cd(" "+A.n(n.f),l,l,l,l,l,l),B.OH,A.cd(B.b.bH(n.r,", "),l,l,l,l,l,l)],q),B.a6,B.ag,B.at,0),B.DY,A.cd("Description",l,l,l,A.K(a).ok.r,l,l),B.eQ,A.cd(m.a.c.e,l,l,l,A.K(a).ok.y,l,l),B.kR,A.cT(A.auS(B.Fy,B.TY,new A.ahK(a),l),l,1/0)],q),B.bo,B.ag,B.at),l),l)],q)
+q=A.c([new A.AB(r,new A.xs(new A.qK(j,k.d,1/0,350,B.iv,l),l),300,!0,l),new A.MG(new A.bp(B.fD,A.h8(A.c([p,B.eQ,o,B.cj,A.j7(A.c([B.FB,A.cd(" "+A.n(n.f),l,l,l,l,l,l),B.OH,A.cd(B.b.bH(n.r,", "),l,l,l,l,l,l)],q),B.a6,B.ag,B.at,0),B.DY,A.cd("Description",l,l,l,A.K(a).ok.r,l,l),B.eQ,A.cd(m.a.c.e,l,l,l,A.K(a).ok.y,l,l),B.kR,A.cT(A.auS(B.Fy,B.TX,new A.ahK(a),l),l,1/0)],q),B.bo,B.ag,B.at),l),l)],q)
 return A.kx(l,new A.I1(q,B.an,!1,l,l,B.il,l,!1,l,0,l,l,B.hI,B.ae,l,l,B.F,B.ak,l),l,l)}}
 A.ahJ.prototype={
 $0(){var s=this.a,r=$.jz(),q=s.a.c
@@ -83787,7 +83787,7 @@ aam(){var s=$.jz().vs(),r=$.Xd(),q=A.a_(r).i("aK<1>")
 r=A.a5(new A.aK(r,new A.ai5(s),q),q.i("x.E"))
 return r},
 J(a){var s=null,r=this.aam(),q=A.K(a).ax,p=q.aD
-q=A.qi(s,s,s,!0,p==null?q.k2:p,s,1,s,s,s,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,B.U1,s,s,s,1,s,!0)
+q=A.qi(s,s,s,!0,p==null?q.k2:p,s,1,s,s,s,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,B.U0,s,s,s,1,s,!0)
 p=r.length
 return A.kx(q,p===0?B.C7:A.a40(new A.ai6(r),p,B.fD,s,B.an,!1),s,s)}}
 A.ai5.prototype={
@@ -83817,7 +83817,7 @@ A.Jc.prototype={
 J(a){var s,r=null,q=$.Xd(),p=A.hv(q,0,A.l7(5,"count",t.S),A.a_(q).c).dW(0)
 q=A.K(a).ax
 s=q.aD
-return A.kx(A.qi(r,r,r,!0,s==null?q.k2:s,r,1,r,r,0,!1,r,!1,r,r,r,r,!0,r,r,r,r,r,B.U2,r,r,r,1,r,!0),A.acG(A.h8(A.c([new A.bp(B.n1,A.cd("Top 5 Novels",r,r,r,A.K(a).ok.r,r,r),r),A.cT(A.a40(new A.a2A(p),p.length,B.n0,r,B.aW,!1),240,r),new A.bp(B.n1,A.cd("Trending",r,r,r,A.K(a).ok.r,r,r),r),A.a40(new A.a2B(),3,B.fD,B.Ky,B.an,!0)],t.p),B.bo,B.ag,B.at),r),r,B.JQ)}}
+return A.kx(A.qi(r,r,r,!0,s==null?q.k2:s,r,1,r,r,0,!1,r,!1,r,r,r,r,!0,r,r,r,r,r,B.U1,r,r,r,1,r,!0),A.acG(A.h8(A.c([new A.bp(B.n1,A.cd("Top 5 Novels",r,r,r,A.K(a).ok.r,r,r),r),A.cT(A.a40(new A.a2A(p),p.length,B.n0,r,B.aW,!1),240,r),new A.bp(B.n1,A.cd("Trending",r,r,r,A.K(a).ok.r,r,r),r),A.a40(new A.a2B(),3,B.fD,B.Ky,B.an,!0)],t.p),B.bo,B.ag,B.at),r),r,B.JQ)}}
 A.a2A.prototype={
 $2(a,b){return new A.rN(this.a[b],null)},
 $S:510}
@@ -83835,7 +83835,7 @@ r=this.c
 r.toString
 A.eO(r,!1).VK(A.nj(B.ny),new A.ajM())}},
 J(a){var s=this,r=null
-return A.kx(r,A.fv(A.acG(A.av6(A.h8(A.c([A.ar5("assets/images/logo.png",r,r,120),B.cj,A.cd("Welcome Back!",r,r,r,A.K(a).ok.e,r,r),B.z0,A.Nb(s.d,B.nM,B.zr,!1,new A.ajN()),B.cj,A.Nb(s.e,B.nN,r,!0,new A.ajO()),B.kR,A.cT(A.auQ(!1,B.U0,r,r,r,r,r,r,s.ga7E(),r,r),r,1/0),B.cj,A.arR(B.U6,new A.ajP(a),r)],t.p),B.a6,B.h8,B.at),s.f),B.j3),r,r),r,r)}}
+return A.kx(r,A.fv(A.acG(A.av6(A.h8(A.c([A.ar5("assets/images/logo.png",r,r,120),B.cj,A.cd("Welcome Back!",r,r,r,A.K(a).ok.e,r,r),B.z0,A.Nb(s.d,B.nM,B.zr,!1,new A.ajN()),B.cj,A.Nb(s.e,B.nN,r,!0,new A.ajO()),B.kR,A.cT(A.auQ(!1,B.U_,r,r,r,r,r,r,s.ga7E(),r,r),r,1/0),B.cj,A.arR(B.U6,new A.ajP(a),r)],t.p),B.a6,B.h8,B.at),s.f),B.j3),r,r),r,r)}}
 A.ajM.prototype={
 $1(a){return!1},
 $S:200}
@@ -83958,7 +83958,7 @@ var s=this.c
 s.toString
 A.eO(s,!1).eq()}},
 J(a){var s=null
-return A.kx(A.qi(s,s,s,!0,s,s,1,s,s,s,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,B.U4,s,s,s,1,s,!0),A.fv(A.acG(A.av6(A.h8(A.c([A.cd("Create Your Account",s,s,s,A.K(a).ok.e,s,s),B.z0,A.Nb(s,B.G2,s,!1,new A.al5()),B.cj,A.Nb(s,B.nM,s,!1,new A.al6()),B.cj,A.Nb(s,B.nN,s,!0,new A.al7()),B.kR,A.cT(A.auQ(!1,B.TZ,s,s,s,s,s,s,this.ga8q(),s,A.aqS(s,s,s,s,s,s,s,s,s,s,s,s,B.Ez,s,s,s,s,s,s,s)),s,1/0)],t.p),B.a6,B.ag,B.at),this.d),B.j3),s,s),s,s)}}
+return A.kx(A.qi(s,s,s,!0,s,s,1,s,s,s,!1,s,!1,s,s,s,s,!0,s,s,s,s,s,B.U4,s,s,s,1,s,!0),A.fv(A.acG(A.av6(A.h8(A.c([A.cd("Create Your Account",s,s,s,A.K(a).ok.e,s,s),B.z0,A.Nb(s,B.G2,s,!1,new A.al5()),B.cj,A.Nb(s,B.nM,s,!1,new A.al6()),B.cj,A.Nb(s,B.nN,s,!0,new A.al7()),B.kR,A.cT(A.auQ(!1,B.TY,s,s,s,s,s,s,this.ga8q(),s,A.aqS(s,s,s,s,s,s,s,s,s,s,s,s,B.Ez,s,s,s,s,s,s,s)),s,1/0)],t.p),B.a6,B.ag,B.at),this.d),B.j3),s,s),s,s)}}
 A.al5.prototype={
 $1(a){return a.length===0?"Username tidak boleh kosong":null},
 $S:55}
@@ -83975,7 +83975,7 @@ aA(){this.aR()
 this.a3j()},
 a3j(){A.bR(B.Ed,new A.an0(this))},
 J(a){var s=null
-return A.kx(s,A.fv(A.h8(A.c([A.ar5("assets/images/logo.png",s,s,150),B.OL,B.Cc,B.OK,B.TX],t.p),B.a6,B.h8,B.at),s,s),s,s)}}
+return A.kx(s,A.fv(A.h8(A.c([A.ar5("assets/images/logo.png",s,s,150),B.OL,B.Cc,B.OK,B.U2],t.p),B.a6,B.h8,B.at),s,s),s,s)}}
 A.an0.prototype={
 $0(){var s,r,q=$.jz().a
 q===$&&A.a()
@@ -87567,8 +87567,8 @@ B.JV=new A.cD([50,B.mw,100,B.CZ,200,B.CP,300,B.my,350,B.d3,400,B.Cx,500,B.mF,600
 B.ua=new A.op(B.JV,1,0.6196078431372549,0.6196078431372549,0.6196078431372549,B.f)
 B.Fw=new A.cJ(B.nA,80,B.ua,null,null)
 B.cj=new A.ei(null,16,null,null)
-B.U_=new A.dm("Anda belum memiliki novel favorit.",null,null,null,null,null,null,null,null)
-B.GX=s([B.Fw,B.cj,B.U_],t.p)
+B.TZ=new A.dm("Anda belum memiliki novel favorit.",null,null,null,null,null,null,null,null)
+B.GX=s([B.Fw,B.cj,B.TZ],t.p)
 B.Dm=new A.wC(B.an,B.h8,B.at,B.a6,null,B.dD,null,0,B.GX,null)
 B.C7=new A.lk(B.ab,null,null,B.Dm,null)
 B.C8=new A.wh(null,null,null,null,null,null,null,null,null)
@@ -89973,12 +89973,12 @@ B.T3=new A.l(!0,B.l,null,".AppleSystemUIFont",null,null,null,null,null,null,null
 B.Q7=new A.l(!0,B.l,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.e,null,null,null,"blackRedwoodCity labelSmall",null,null,null,null)
 B.TV=new A.dy(B.RL,B.QP,B.RM,B.Sk,B.Qt,B.QA,B.R8,B.S7,B.Rm,B.SQ,B.PY,B.Qi,B.SM,B.T3,B.Q7)
 B.TW=new A.dm("Logout",null,null,null,null,null,null,null,null)
-B.TX=new A.dm("Loading your library...",null,null,null,null,null,null,null,null)
-B.TY=new A.dm("Mulai Baca (Episode 1)",null,null,null,null,null,null,null,null)
-B.TZ=new A.dm("Register",null,null,null,null,null,null,null,null)
-B.U0=new A.dm("Login",null,null,null,null,null,null,null,null)
-B.U1=new A.dm("My Favorites",null,null,null,null,null,null,null,null)
-B.U2=new A.dm("Novel Library",null,null,null,null,null,null,null,null)
+B.TX=new A.dm("Mulai Baca (Episode 1)",null,null,null,null,null,null,null,null)
+B.TY=new A.dm("Register",null,null,null,null,null,null,null,null)
+B.U_=new A.dm("Login",null,null,null,null,null,null,null,null)
+B.U0=new A.dm("My Favorites",null,null,null,null,null,null,null,null)
+B.U1=new A.dm("Novel Library",null,null,null,null,null,null,null,null)
+B.U2=new A.dm("Loading your novel world...",null,null,null,null,null,null,null,null)
 B.U3=new A.dm("My Profile",null,null,null,null,null,null,null,null)
 B.l0=new A.dm("Reading History",null,null,null,null,null,null,null,null)
 B.zv=new A.dm("Settings",null,null,null,null,null,null,null,null)
